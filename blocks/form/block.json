@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.3/block.json",
+	"apiVersion": 3,
+	"name": "evo-support/form",
+	"title": "Evo Support form",
+	"category": "widgets",
+	"icon": "feedback",
+	"description": "A form of Settings, Forms: each sending opens a ticket or a chat.",
+	"keywords": [
+		"contact",
+		"form",
+		"support",
+		"ticket"
+	],
+	"textdomain": "evo-support",
+	"attributes": {
+		"form": {
+			"type": "string",
+			"default": ""
+		},
+		"side": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	}
+}

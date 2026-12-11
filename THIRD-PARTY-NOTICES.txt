@@ -1,0 +1,26 @@
+Evo Support: third-party code
+
+The code of others the plugin carries, with its versions, licences and copyrights. readme.txt names each package under Third-party code.
+
+Each minified script and stylesheet in assets (name.min.js, name.min.css) has its readable version beside it (name.js, name.css), from the same sources.
+
+The visitor panel (assets/panel.min.js) includes these, with notices atop each file:
+
+* Preact (preact) 10.29.8, MIT License, Copyright (c) 2015-present Jason Miller
+* @wordpress/i18n 5.26.0, GPL 2.0 or later, Copyright 2016-2025 by the contributors
+* Tannin (tannin) 1.2.0, with @tannin/compile 1.1.0, @tannin/evaluate 1.2.0, @tannin/plural-forms 1.1.0 and @tannin/postfix 1.1.0, MIT License, Copyright Andrew Duthie
+* memize 2.1.1, MIT License, Copyright Andrew Duthie
+* sprintf-js 1.1.3, BSD 3-Clause License, Copyright (c) 2007-present, Alexandru Mărășteanu
+* @wordplus/realtime-ui 1.1.0, MIT License, Copyright (c) 2026 WordPlus
+* react-merge-refs 2.1.1, MIT License, Copyright (c) 2020 Greg Bergé
+
+The wp-admin screens (admin.min.js) and call screens (call.min.js, admin-call.min.js) bundle the last two, call.min.js Preact too, taking React and translations from the page. The wp-admin screens also bundle qrcode-generator 1.4.4, MIT License, Copyright (c) 2009 Kazuhiko Arase, for the code of Your profile. Your requests (requests.min.js) bundles the same as the visitor panel, the pre-chat form (prechat.min.js) Preact and the last two, the files of a form (form-files.min.js) @wordplus/realtime-ui, and the chat on another website (website.min.js) @wordpress/i18n, Tannin, memize and sprintf-js. Others bundle no third-party code.
+
+The country flags are flag-icons, MIT License, Copyright (c) 2013 Panayiotis Lipiridis, its licence in vendor/sdk/geo/flags/LICENSE. The location databases are read by the MaxMind DB Reader for PHP, renamed under WordPlusSDK, Apache License 2.0, its licence in vendor/sdk/src/geo/reader/LICENSE. The photo editor of the SDK (vendor/sdk/profiles) bundles Cropper.js 1.6.2, MIT License, Copyright 2015-present Chen Fengyuan, and Lucide icons, its notices in vendor/sdk/profiles/THIRD-PARTY-NOTICES.txt. The viewer of pictures in the inbox, the lightbox of the SDK (vendor/sdk/lightbox/lightbox.min.js), bundles fslightbox-react 2.0.2, changed, MIT License, Copyright (c) Piotr Zdziarski, its notices in vendor/sdk/lightbox/THIRD-PARTY-NOTICES.txt. The captcha serves the widget of Friendly Captcha, @friendlycaptcha/sdk 1.1.3 in vendor/sdk/captcha/friendly, Mozilla Public License 2.0, Copyright (c) Friendly Captcha GmbH 2023, its licence and readable version beside it. The marks of the AI providers (vendor/sdk/ai/logos.svg) are of LobeHub Icons and LocalAI, MIT License, their licences in vendor/sdk/ai/THIRD-PARTY-NOTICES.txt, trademarks of their owners shown only to name their services.
+
+The marks of Claude, Cursor and Zed in AI agents of wp-admin (admin.min.js, from packages/admin/src/app-logos.tsx) are of Simple Icons 16.39.0 (simpleicons.org), CC0 1.0, trademarks of their owners shown only to name their apps. ChatGPT, Codex and Gemini CLI there take the marks of the AI providers above.
+
+The line icons of the bubble, the panel, the forms and wp-admin, and those to choose for the button (includes/class-evo-support-icons.php), are of Lucide (lucide.dev), ISC License, Copyright (c) 2026 Lucide Icons and Contributors, some derived from the Feather project, MIT License, Copyright (c) 2013-present Cole Bemis, with both licences in that file.
+
+The AI of the WordPlus SDK (vendor/sdk/ai) asks the providers through PHP packages renamed under WordPlusSDK, all MIT License, each with its licence in vendor/sdk/ai/dependencies: Guzzle, ReactPHP, evenement, nyholm/psr7, the PSR interfaces, fig/http-message-util, getallheaders, two of Symfony and the class loader of Composer.
+

@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.3/block.json",
+	"apiVersion": 3,
+	"name": "evo-support/your-requests",
+	"title": "Your requests",
+	"category": "widgets",
+	"icon": "format-chat",
+	"description": "What a visitor sent by email, by a form, or from a chat that became a request.",
+	"textdomain": "evo-support",
+	"attributes": {},
+	"supports": {
+		"html": false
+	}
+}
